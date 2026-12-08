@@ -1,0 +1,10 @@
+{
+  "name": "cartcomic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web del Treball de Recerca «Cómic o audio»: comprender y recordar la terapia CAR-T en la esclerosis sistémica",
+  "author": "Cloe Monté Sihuro",
+  "scripts": {
+    "dev": "npx serve public -l 3000"
+  }
+}

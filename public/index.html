@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómic o audio · Entender y recordar la terapia CAR-T</title>
+<meta name="description" content="Treball de Recerca: ¿qué formato ayuda más a entender y recordar la terapia CAR-T en la esclerosis sistémica? Un cómic pintado a mano frente a un audio.">
+<meta property="og:title" content="Cómic o audio">
+<meta property="og:description" content="Un estudio comparativo con un cómic dibujado y pintado a mano a la acuarela.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="author" content="Cloe Monté Sihuro">
+<link rel="canonical" href="https://cartcomic.vercel.app/">
+<meta property="og:url" content="https://cartcomic.vercel.app/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Cómic o audio">
+<meta property="og:image" content="https://cartcomic.vercel.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cómic o audio: entender y recordar la terapia CAR-T">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/open-sauce-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/open-sauce-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="nav">
+  <div class="nav__in">
+    <a class="brand" href="#inicio"><span class="dot" aria-hidden="true"></span>Cómic o audio</a>
+    <nav aria-label="Principal">
+      <a href="#comic">Cómic</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a><a href="#resultados">Resultados</a><a href="#conclusiones">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section id="inicio" class="hero">
+  <p class="eyebrow">Treball de Recerca</p>
+  <h1>Cómic <span class="gray">o</span> <span class="amber">audio</span></h1>
+  <p class="lead">¿Qué formato ayuda más a entender y recordar la terapia CAR-T en la esclerosis sistémica?</p>
+  <div class="cta"><a class="btn" href="#comic">Leer el cómic</a><a class="link" href="#proceso">Ver cómo se pintó ›</a></div>
+  <figure class="hero__img reveal">
+    <div class="ph" role="img" aria-label="Espacio para la lámina 17 del cómic"><span>Lámina 17 del cómic<br><small>/assets/img/comic/lamina-17.jpg</small></span></div>
+    <figcaption>Acuarela sobre papel A6, sin inteligencia artificial.</figcaption>
+  </figure>
+</section>
+
+<section class="stats">
+  <div class="stat reveal"><b>30</b><span>participantes</span></div>
+  <div class="stat reveal"><b>21</b><span>láminas a mano</span></div>
+  <div class="stat reveal"><b>85 %</b><span>retención del cómic a 7 días</span></div>
+  <div class="stat reveal"><b>75 %</b><span>retención del audio a 7 días</span></div>
+</section>
+
+<section id="comic" class="block">
+  <p class="eyebrow">El cómic</p>
+  <h2>Léelo tú mismo.</h2>
+  <p class="body reveal">Veintiuna láminas pintadas a mano con acuarela. Avanza con los botones, con las flechas del teclado o deslizando el dedo.</p>
+  <div class="viewer reveal" id="viewer" role="region" aria-roledescription="carrusel" aria-label="Cómic: 21 láminas">
+    <div class="viewer__stage" id="stage" tabindex="0" aria-live="polite"></div>
+    <button type="button" class="vb vb--prev" id="prev" aria-label="Lámina anterior">‹</button>
+    <button type="button" class="vb vb--next" id="next" aria-label="Lámina siguiente">›</button>
+    <div class="viewer__bar"><span id="count">1 / 21</span><div class="bar" aria-hidden="true"><i id="fill"></i></div><button type="button" id="fs" aria-label="Pantalla completa">⤢</button></div>
+  </div>
+  <noscript><p class="note">El visor necesita JavaScript. <a href="/pdf">Descarga el trabajo en PDF</a> para leer el cómic.</p></noscript>
+  <div class="thumbs reveal" id="thumbs" aria-label="Ir a una lámina"></div>
+  <p class="note">Los colores agrupan las láminas por bloques: el sistema de defensa, autoinmunidad y esclerosis, la célula B y CD19, la CAR-T y qué aporta.</p>
+</section>
+
+<section id="proceso" class="block alt">
+  <p class="eyebrow">El proceso</p>
+  <h2>Así se pinta una célula.</h2>
+  <p class="body reveal">Del boceto a la acuarela, cada lámina hecha a mano y sin inteligencia artificial.</p>
+  <figure class="video reveal">
+    <video controls preload="none" playsinline poster="/assets/img/proceso/poster-timelapse.jpg" aria-label="Timelapse del proceso de pintura del cómic">
+      <source src="/assets/video/timelapse-comic.mp4" type="video/mp4">
+      Tu navegador no admite vídeo. <a href="/assets/video/timelapse-comic.mp4">Descárgalo aquí</a>.
+    </video>
+    <figcaption>[Timelapse de la creación de una lámina: añadir descripción y duración.]</figcaption>
+  </figure>
+  <h3 class="sub">Fotos del proceso</h3>
+  <div class="photos" id="photos">
+    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-01.jpg"><span class="frame"><img src="/assets/img/proceso/foto-01.jpg" alt="[Describir la foto: boceto a lápiz]" loading="lazy"></span><span class="cap">Boceto a lápiz</span></button></figure>
+    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-02.jpg"><span class="frame"><img src="/assets/img/proceso/foto-02.jpg" alt="[Describir la foto: entintado]" loading="lazy"></span><span class="cap">Entintado</span></button></figure>
+    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-03.jpg"><span class="frame"><img src="/assets/img/proceso/foto-03.jpg" alt="[Describir la foto: primeras capas de acuarela]" loading="lazy"></span><span class="cap">Primeras capas de acuarela</span></button></figure>
+    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-04.jpg"><span class="frame"><img src="/assets/img/proceso/foto-04.jpg" alt="[Describir la foto: detalles y sombras]" loading="lazy"></span><span class="cap">Detalles y sombras</span></button></figure>
+    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-05.jpg"><span class="frame"><img src="/assets/img/proceso/foto-05.jpg" alt="[Describir la foto: materiales]" loading="lazy"></span><span class="cap">Materiales</span></button></figure>
+    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-06.jpg"><span class="frame"><img src="/assets/img/proceso/foto-06.jpg" alt="[Describir la foto: láminas terminadas]" loading="lazy"></span><span class="cap">Láminas terminadas</span></button></figure>
+  </div>
+  <dialog id="lightbox" aria-label="Foto ampliada"><button type="button" class="x" id="lbx" aria-label="Cerrar">✕</button><img alt=""><p></p></dialog>
+</section>
+
+<section id="estudio" class="block">
+  <p class="eyebrow">01 · Pregunta</p>
+  <h2>Un tema difícil, dos maneras de contarlo.</h2>
+  <p class="body reveal">[Texto de introducción: por qué la terapia CAR-T, qué es la esclerosis sistémica y cuál es la laguna que cubre el trabajo.]</p>
+  <div class="card reveal"><h3>Hipótesis</h3><p>[Los dos formatos mejorarán la comprensión inmediata, pero el cómic ayudará más a retener a los siete días.]</p></div>
+</section>
+
+<section id="formatos" class="block alt">
+  <p class="eyebrow">02 · Formatos</p>
+  <h2>Mismo contenido. Distinto camino.</h2>
+  <div class="grid2">
+    <article class="card reveal"><div class="ph ph--teal"><span>Cómic</span></div><h3>El cómic</h3><p>[21 láminas pintadas a acuarela, de lo general a lo particular, en cinco bloques. Lectura de unos 7 minutos.]</p></article>
+    <article class="card reveal"><div class="ph ph--amber"><span>Audio</span></div><h3>El audio</h3><p>[Locución de 6 min 45 s con el mismo contenido y el mismo orden. Una sola voz, sin música.]</p><p><audio controls preload="none" aria-label="Audio explicativo de la terapia CAR-T" src="/assets/audio/audio-car-t.mp3">Tu navegador no admite audio. <a href="/assets/audio/audio-car-t.mp3">Descárgalo aquí</a>.</audio></p></article>
+  </div>
+</section>
+
+<section id="metodo" class="block">
+  <p class="eyebrow">03 · Método</p>
+  <h2>Dos grupos, tres momentos.</h2>
+  <ol class="steps">
+    <li class="reveal"><b>Antes</b><span>Cuestionario de 8 preguntas</span></li>
+    <li class="reveal"><b>Justo después</b><span>Material + cuestionario</span></li>
+    <li class="reveal"><b>7 días</b><span>Cuestionario de retención</span></li>
+  </ol>
+  <p class="body reveal">[Participantes, instrumentos y análisis de datos.]</p>
+</section>
+
+<section id="resultados" class="block alt">
+  <p class="eyebrow">04 · Resultados</p>
+  <h2>Los dos enseñan. El cómic se recuerda más.</h2>
+  <div class="grid3">
+    <div class="card reveal"><h3>Comprensión inmediata</h3><p class="big">≈ +3</p><p>puntos sobre 10 en ambos grupos</p></div>
+    <div class="card reveal"><h3>Media a los 7 días</h3><p class="big"><span class="teal">5,67</span> <span class="gray">vs</span> <span class="amber">4,75</span></p><p>cómic frente a audio</p></div>
+    <div class="card reveal"><h3>Valoración</h3><p class="big">93 %</p><p>valoró alta la claridad del cómic</p></div>
+  </div>
+  <div class="card reveal chart"><div class="ph">[Gráficos: figuras 4 a 7]</div></div>
+  <p class="note">Muestra pequeña y de conveniencia: resultados orientativos.</p>
+</section>
+
+<section id="conclusiones" class="block">
+  <p class="eyebrow">05 · Conclusiones</p>
+  <h2>Formatos que se complementan.</h2>
+  <p class="body reveal">[Respuesta a la pregunta, limitaciones y qué mejoraría la autora.]</p>
+  <div class="cta"><a class="btn" href="/assets/docs/comic-o-audio.pdf" download>Descargar el trabajo (PDF)</a></div>
+</section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div><b>Cloe Monté Sihuro</b><br>Tutora: Alexia Basso · La Vall · Curso 2026-2027</div>
+    <div class="small">Cómic hecho a mano, sin inteligencia artificial.<br>Tipografía Open Sauce Sans (licencia OFL).</div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</body>
+</html>
