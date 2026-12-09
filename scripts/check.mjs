@@ -2,7 +2,8 @@
 // Uso: npm run check  (falla solo si falta algo imprescindible; lo pendiente se lista aparte)
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-const pub = new URL('../public/', import.meta.url).pathname;
+import { fileURLToPath } from 'node:url';
+const pub = fileURLToPath(new URL('../public/', import.meta.url));
 const files = ['index.html', '404.html', 'assets/js/main.js', 'assets/css/styles.css'];
 const refs = new Set(['/assets/img/og.jpg', '/assets/img/comic/lamina-17.jpg']);
 for (let k = 1; k <= 21; k++) refs.add(`/assets/img/comic/lamina-${String(k).padStart(2, '0')}.jpg`);
