@@ -15,7 +15,7 @@ Web del Treball de Recerca de Cloe Monté Sihuro. Sitio estático, sin build ni 
 `/comic` · `/audio` · `/pdf`
 
 ## Local
-`npm run dev` (http://localhost:3000)
+`npm run dev` (http://localhost:3000) · `npm run check` revisa que todas las rutas existen antes de hacer push
 
 ## Vídeo
 MP4 H.264 1080p, ideal por debajo de 20 MB (GitHub rechaza más de 100 MB). Si pesa más, YouTube «no listado» incrustado.

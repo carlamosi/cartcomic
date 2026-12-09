@@ -5,6 +5,7 @@
   "description": "Web del Treball de Recerca «Cómic o audio»: comprender y recordar la terapia CAR-T en la esclerosis sistémica",
   "author": "Cloe Monté Sihuro",
   "scripts": {
-    "dev": "npx serve public -l 3000"
+    "dev": "npx serve public -l 3000",
+    "check": "node scripts/check.mjs"
   }
 }
