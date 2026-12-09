@@ -2,142 +2,238 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>¿Se entiende mejor en cómic o en audio? · La terapia CAR-T explicada a mano</title>
-<meta name="description" content="Un cómic de 30 láminas pintadas a mano a acuarela sobre la terapia CAR-T en la esclerosis sistémica, y un estudio que lo compara con un audio.">
+<meta name="description" content="La terapia CAR-T contada en un cómic de 30 láminas pintadas a mano y en un audio. Un estudio con 30 personas para saber qué formato se entiende y se recuerda mejor.">
 <meta property="og:title" content="¿Se entiende mejor en cómic o en audio?">
-<meta property="og:description" content="La terapia CAR-T explicada a mano: léelo, mira cómo se pintó y descubre qué formato se recuerda más.">
+<meta property="og:description" content="La terapia CAR-T explicada a mano: léelo, escúchalo y descubre qué formato se recuerda más.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta name="color-scheme" content="light dark">
-<meta name="author" content="Cloe Monté Sihuro">
-<link rel="canonical" href="https://cartcomic.vercel.app/">
 <meta property="og:url" content="https://cartcomic.vercel.app/">
 <meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="¿Se entiende mejor en cómic o en audio?">
+<meta property="og:site_name" content="CAR-T a mano">
 <meta property="og:image" content="https://cartcomic.vercel.app/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lámina del cómic sobre la terapia CAR-T, pintada a acuarela">
 <meta name="twitter:card" content="summary_large_image">
-<script>document.documentElement.classList.add("js")</script>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a20" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="author" content="Cloe Monté Sihuro">
+<link rel="canonical" href="https://cartcomic.vercel.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/open-sauce-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/open-sauce-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/open-sauce-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/styles.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-com" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M12 4v16 M3 12h9"/></symbol>
+<symbol id="i-aud" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2 M4 14h3v6H5a1 1 0 0 1-1-1z M20 14h-3v6h2a1 1 0 0 0 1-1z"/></symbol>
+<symbol id="i-exp" viewBox="0 0 24 24"><path d="M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3 M7.5 15h9"/></symbol>
+<symbol id="i-res" viewBox="0 0 24 24"><path d="M5 20v-7 M12 20V5 M19 20v-10 M3 20h18"/></symbol>
+<symbol id="i-pro" viewBox="0 0 24 24"><path d="M20 4 10 14 M10 14c-2.5-1-5 .5-5 3 0 1.5-.8 2.6-2 3 3 .8 7 .5 8-2 .6-1.5-.1-3.3-1-4z"/></symbol>
+<symbol id="i-def" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>
+<symbol id="i-cel" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M10 10a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0z"/></symbol>
+<symbol id="i-dia" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M12 12h.01"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-per" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M17 11a2.5 2.5 0 1 0 0-5M17 14a5 5 0 0 1 4 6"/></symbol>
+<symbol id="i-dur" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"/></symbol>
+<symbol id="i-big" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h6"/></symbol>
+<symbol id="i-shr" viewBox="0 0 24 24"><path d="M12 15V4 M8 8l4-4 4 4 M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></symbol>
+<symbol id="i-rot" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9 M20 4v5h-5 M20 12a8 8 0 0 1-14 5.3L4 15 M4 20v-5h5"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14 M16 5v14"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+</svg>
+
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header class="nav">
-  <div class="nav__in">
-    <a class="brand" href="#inicio"><span class="dot" aria-hidden="true"></span>Cómic o audio</a>
-    <nav aria-label="Principal">
-      <a href="#comic">Cómic</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a><a href="#resultados">Resultados</a><a href="#conclusiones">Conclusiones</a>
-    </nav>
-  </div>
+
+<header class="bar">
+  <a class="brand" href="#inicio"><svg class="i" width="24" height="24" aria-hidden="true"><use href="#i-def"/></svg>CAR-T a mano</a>
+  <nav class="menu" aria-label="Secciones">
+    <a class="t-com" href="#comic"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-com"/></svg><em>Cómic</em></a>
+    <a class="t-aud" href="#audio"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-aud"/></svg><em>Audio</em></a>
+    <a class="t-exp" href="#experimento"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-exp"/></svg><em>Experimento</em></a>
+    <a class="t-res" href="#resultados"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-res"/></svg><em>Resultados</em></a>
+    <a class="t-pro" href="#proceso"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-pro"/></svg><em>Proceso</em></a>
+  </nav>
+  <button type="button" class="ib sh" id="share" aria-label="Compartir esta web"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-shr"/></svg></button>
 </header>
 
 <main id="contenido">
-<section id="inicio" class="hero">
-  <p class="eyebrow">Treball de Recerca</p>
-  <h1>¿Se entiende mejor en <span class="teal">cómic</span> <span class="gray">o</span> en <span class="amber">audio</span>?</h1>
-  <p class="lead">La terapia CAR-T explicada a mano</p>
-  <div class="cta"><a class="btn" href="#comic">Leer el cómic</a><a class="link" href="#proceso">Ver cómo se pintó ›</a></div>
+
+<section id="inicio" class="hero t-com">
+  <div class="in">
+    <div class="copy">
+      <p class="kick"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-def"/></svg>Trabajo de investigación de Cloe Monté</p>
+      <h1>La terapia <span class="nb">CAR-T</span>, contada en cómic y en audio.</h1>
+      <p class="lead">Dibujé un cómic y grabé un audio sobre la misma terapia. Los probé con 30 personas para saber cuál se entiende y se recuerda mejor.</p>
+      <div class="cta">
+        <a class="btn b-azul" href="#comic"><svg class="i" width="20" height="20" aria-hidden="true"><use href="#i-com"/></svg>Leer el cómic</a>
+        <a class="btn b-amb" href="#audio"><svg class="i" width="20" height="20" aria-hidden="true"><use href="#i-aud"/></svg>Escuchar el audio</a>
+      </div>
+      <a class="lnk" data-pdf hidden href="/assets/docs/trabajo-de-investigacion.pdf"><svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-doc"/></svg>Leer el trabajo completo en PDF</a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <img class="esc" src="/assets/img/hero/hero-escudo.webp" width="660" height="540" alt="" fetchpriority="high">
+      <img class="car" src="/assets/img/hero/hero-car.webp" width="260" height="610" alt="" fetchpriority="high">
+    </div>
+  </div>
 </section>
 
-<section id="comic" class="block">
-  <p class="eyebrow">El cómic</p>
-  <h2>Léelo tú mismo.</h2>
-  <p class="body">Treinta láminas pintadas a mano con acuarela, de lo general a lo particular.</p>
-  <div class="viewer" id="viewer" role="region" aria-roledescription="carrusel" aria-label="Cómic: 30 láminas">
-    <div class="viewer__stage" id="stage" tabindex="0" aria-live="polite"></div>
-    <button type="button" class="vb vb--prev" id="prev" aria-label="Lámina anterior">‹</button>
-    <button type="button" class="vb vb--next" id="next" aria-label="Lámina siguiente">›</button>
-    <div class="viewer__bar"><span id="count">1 / 30</span><div class="bar" aria-hidden="true"><i id="fill"></i></div><button type="button" id="fs" aria-label="Ampliar">⤢</button></div>
+<section id="ideas" class="ideas">
+  <div class="in">
+    <h2>Tres ideas para empezar</h2>
+    <ul class="trio">
+      <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-def"/></svg><b>Defensa</b><p>Tu cuerpo se defiende de lo que viene de fuera. A veces se equivoca y ataca lo propio: eso es una enfermedad <button type="button" class="gl" data-def="Cuando las defensas del cuerpo atacan por error células sanas propias.">autoinmune</button>.</p></li>
+      <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-cel"/></svg><b>CAR-T</b><p>Se toman defensas del propio paciente, se les enseña a reconocer una <button type="button" class="gl" data-def="La proteína que la CAR-T aprende a reconocer. Aquí es CD19, que está en la superficie de las células B.">diana</button> y se devuelven al cuerpo.</p></li>
+      <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-dia"/></svg><b>Esclerosis sistémica</b><p>Una enfermedad autoinmune que endurece la piel y daña órganos. Es donde se investiga esta terapia.</p></li>
+    </ul>
+    <p class="gdef" id="gdef" role="status" hidden></p>
   </div>
-  <p class="hint" id="hint"><span class="t">Desliza para pasar de lámina · gira el móvil para verla más grande</span><span class="d">Usa las flechas del teclado o los botones</span></p>
-  <noscript><p class="note">El visor necesita JavaScript para mostrar las láminas.</p></noscript>
-  <div class="thumbs" id="thumbs" aria-label="Ir a una lámina"></div>
-  <p class="note">Cada color es un bloque: <b class="k1">el sistema de defensa</b>, <b class="k2">la enfermedad</b>, <b class="k3">la célula T y el CAR</b>, <b class="k4">el tratamiento paso a paso</b> y <b class="k5">qué se sabe y qué falta</b>.</p>
 </section>
 
-<section id="proceso" class="block alt">
-  <p class="eyebrow">El proceso</p>
-  <h2>Así se pinta una célula.</h2>
-  <p class="body reveal">Del boceto a la acuarela, todo a mano y sin inteligencia artificial.</p>
-  <figure class="video reveal">
-    <video controls preload="none" playsinline poster="/assets/img/proceso/poster-timelapse.jpg" aria-label="Timelapse del proceso de pintura del cómic">
-      <source src="/assets/video/timelapse-comic.mp4" type="video/mp4">
-      Tu navegador no admite vídeo. <a href="/assets/video/timelapse-comic.mp4">Descárgalo aquí</a>.
-    </video>
-    <figcaption>Más de hora y media de pintura, resumida en un minuto.</figcaption>
-  </figure>
-  <h3 class="sub">Las tres fases</h3>
-  <div class="photos" id="photos">
-    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-01.jpg"><span class="frame"><img src="/assets/img/proceso/foto-01.jpg" alt="Fase de boceto a lápiz de una lámina" loading="lazy"></span><span class="cap">Lápiz</span></button></figure>
-    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-02.jpg"><span class="frame"><img src="/assets/img/proceso/foto-02.jpg" alt="Una mano entinta una lámina con un rotulador fino" loading="lazy"></span><span class="cap">Entintado</span></button></figure>
-    <figure class="photo reveal"><button type="button" data-full="/assets/img/proceso/foto-03.jpg"><span class="frame"><img src="/assets/img/proceso/foto-03.jpg" alt="Fase de acuarela sobre la lámina entintada" loading="lazy"></span><span class="cap">Acuarela</span></button></figure>
+<section id="comic" class="sec alt t-com">
+  <div class="in">
+    <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-com"/></svg>Cómic</p>
+    <h2>Léelo en unos 4 minutos</h2>
+    <p class="lead">Treinta láminas pintadas a mano, de lo general a lo particular.</p>
+    <div class="vw" id="vw">
+      <div class="view" id="viewer" role="region" aria-roledescription="carrusel" aria-label="Cómic: 30 láminas">
+        <div class="stage" id="stage" tabindex="0"></div>
+        <div class="ctl">
+          <button type="button" class="ib" id="prev" aria-label="Lámina anterior"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <div class="cnt" aria-live="polite"><b><span id="num">1</span> <small>de 30</small></b><span id="ttl" class="ttl">Portada</span></div>
+          <div class="gr">
+            <button type="button" class="ib" id="fs" aria-label="Pantalla completa"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-big"/></svg></button>
+            <button type="button" class="ib f" id="next" aria-label="Lámina siguiente"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+        <div class="ths" id="ths" aria-hidden="true"></div>
+        <div class="leg" id="leg" role="group" aria-label="Ir a un capítulo">
+          <span class="lg0">Ir a:</span>
+          <button type="button" data-go="2" style="--q:var(--b1)">Defensa</button>
+          <button type="button" data-go="7" style="--q:var(--b2)">La enfermedad</button>
+          <button type="button" data-go="15" style="--q:var(--b3)">Célula T y CAR</button>
+          <button type="button" data-go="18" style="--q:var(--b4)">El tratamiento</button>
+          <button type="button" data-go="24" style="--q:var(--b5)">Qué falta</button>
+        </div>
+      </div>
+    </div>
+    <p class="rot"><svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-rot"/></svg><span class="touch">Desliza para pasar de lámina. Gira el móvil para verla a pantalla completa.</span><span class="mouse">Usa las flechas ← → del teclado para pasar de lámina.</span></p>
+    <noscript><p class="note">El visor necesita JavaScript para mostrar las láminas.</p></noscript>
   </div>
-  <dialog id="lightbox" aria-label="Foto ampliada"><button type="button" class="x" id="lbx" aria-label="Cerrar">✕</button><img alt=""><p></p></dialog>
 </section>
 
-<section id="estudio" class="block">
-  <p class="eyebrow">El estudio</p>
-  <h2>Un tema difícil, dos maneras de contarlo.</h2>
-  <p class="body reveal">La esclerosis sistémica es una enfermedad autoinmune: el sistema de defensa ataca por error al propio cuerpo. La terapia CAR-T, que nació contra cánceres de la sangre, se está probando en ella. Su mecanismo está lleno de ideas difíciles de imaginar, así que me pregunté:</p>
-  <div class="card reveal"><h3>¿Qué formato ayuda más a entender y recordar la terapia CAR-T: un cómic o un audio?</h3><p>Hipótesis: los dos servirán para entender al momento, pero una semana después el cómic se recordará más.</p></div>
-  <div class="grid2">
-    <article class="card reveal"><h3>El cómic</h3><p>30 láminas pintadas a acuarela, en cinco bloques. Se lee en unos 4 minutos.</p></article>
-    <article class="card reveal"><h3>El audio</h3><p>El mismo contenido y el mismo orden, con una sola voz y sin música. Dura unos 7 minutos.</p></article>
+<section id="audio" class="sec t-aud">
+  <div class="in">
+    <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-aud"/></svg>Audio</p>
+    <h2>O escúchalo</h2>
+    <p class="lead">El mismo contenido y en el mismo orden, con una sola voz y sin música.</p>
+    <div class="pl">
+      <button type="button" class="pb" id="play" aria-label="Reproducir"><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-play"/></svg></button>
+      <div class="wv" id="wave"><input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Posición del audio">
+        <i style="height:10px"></i><i style="height:18px"></i><i style="height:26px"></i><i style="height:14px"></i><i style="height:30px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:28px"></i><i style="height:34px"></i><i style="height:20px"></i><i style="height:10px"></i><i style="height:24px"></i><i style="height:32px"></i><i style="height:16px"></i><i style="height:26px"></i><i style="height:36px"></i><i style="height:18px"></i><i style="height:12px"></i><i style="height:28px"></i><i style="height:22px"></i><i style="height:14px"></i><i style="height:30px"></i><i style="height:20px"></i><i style="height:10px"></i><i style="height:26px"></i><i style="height:34px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:12px"></i><i style="height:28px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:30px"></i><i style="height:14px"></i><i style="height:20px"></i><i style="height:10px"></i><i style="height:26px"></i><i style="height:18px"></i><i style="height:32px"></i><i style="height:12px"></i>
+      </div>
+      <div class="tm"><span id="cur">0:00</span><button type="button" class="pill" id="spd" aria-label="Velocidad de reproducción">1×</button><span id="dur">5:00</span></div>
+    </div>
+    <p class="note" id="aumsg" hidden>No se ha podido cargar el audio. Recarga la página o <a href="/assets/audio/audio-tr.m4a">descárgalo aquí</a>.</p>
+    <audio id="au" preload="metadata" src="/assets/audio/audio-tr.m4a"></audio>
   </div>
-  <ol class="steps">
-    <li class="reveal"><b>Antes</b><span>Cuestionario de 8 preguntas</span></li>
-    <li class="reveal"><b>Justo después</b><span>Material + cuestionario</span></li>
-    <li class="reveal"><b>7 días</b><span>Mismo cuestionario</span></li>
-  </ol>
-  <p class="body reveal">30 personas, 15 por formato.</p>
 </section>
 
-<section id="resultados" class="block alt">
-  <p class="eyebrow">Resultados</p>
-  <h2>Los dos enseñan. El cómic se recuerda más.</h2>
-  <section class="stats" aria-label="Cifras clave">
-    <div class="stat reveal"><b>30</b><span>participantes</span></div>
-    <div class="stat reveal"><b>30</b><span>láminas a mano</span></div>
-    <div class="stat reveal"><b>85 %</b><span>de lo aprendido que conserva el cómic a 7 días</span></div>
-    <div class="stat reveal"><b>75 %</b><span>el audio</span></div>
-  </section>
-  <div class="card reveal chart">
-    <h3>Puntuación media (de 0 a 10)</h3>
-    <p class="legend"><span class="lg lg--c">Cómic</span><span class="lg lg--a">Audio</span></p>
-    <div class="row"><span class="lab">Antes</span><div class="bars"><i class="c" style="--v:36.7"><b>3,67</b></i><i class="a" style="--v:32.5"><b>3,25</b></i></div></div>
-    <div class="row"><span class="lab">Justo después</span><div class="bars"><i class="c" style="--v:66.7"><b>6,67</b></i><i class="a" style="--v:63.3"><b>6,33</b></i></div></div>
-    <div class="row"><span class="lab">A los 7 días</span><div class="bars"><i class="c" style="--v:56.7"><b>5,67</b></i><i class="a" style="--v:47.5"><b>4,75</b></i></div></div>
+<section id="experimento" class="sec alt t-exp">
+  <div class="in">
+    <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-exp"/></svg>Experimento</p>
+    <h2>Cómo lo comprobé</h2>
+    <p class="lead">La pregunta: ¿se entiende mejor en cómic o en audio? Mi hipótesis: los dos servirán para entender, pero una semana después el cómic se recordará más.</p>
+    <ul class="trio">
+      <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-per"/></svg><b>30 personas, dos grupos</b><p>15 recibieron el cómic y 15 el audio.</p></li>
+      <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-com"/></svg><b>Dos formatos</b><p>El cómic son 30 láminas pintadas a acuarela, en cinco bloques. El audio cuenta lo mismo con una sola voz.</p></li>
+      <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-dur"/></svg><b>Tres momentos</b><p>El mismo cuestionario de 8 preguntas antes, justo después y a los siete días.</p></li>
+    </ul>
   </div>
-  <div class="grid3">
-    <div class="card reveal"><h3>Comprensión inmediata</h3><p class="big">≈ +3</p><p>puntos sobre 10 en los dos grupos</p></div>
-    <div class="card reveal"><h3>Media a los 7 días</h3><p class="big"><span class="teal">5,67</span> <span class="gray">vs</span> <span class="amber">4,75</span></p><p>cómic frente a audio</p></div>
-    <div class="card reveal"><h3>Claridad</h3><p class="big">14 de 15</p><p>personas la valoraron alta en el cómic, frente a 8 de 15 en el audio</p></div>
-  </div>
-  <p class="note">Muestra pequeña y de conveniencia: resultados orientativos.</p>
 </section>
 
-<section id="conclusiones" class="block">
-  <p class="eyebrow">Conclusiones</p>
-  <h2>Formatos que se complementan.</h2>
-  <p class="body reveal">Los dos formatos sirvieron para aprender, con una mejora inmediata casi igual. A los siete días el cómic se mantuvo mejor y fue más valorado en claridad, ayuda para recordar e interés. La ventaja es modesta y orientativa, y el audio también funcionó, sobre todo gracias a la palabra: probablemente lo mejor sea combinarlos.</p>
-  <div class="cta"><a class="btn" href="#comic">Volver al cómic</a></div>
+<section id="resultados" class="sec t-res">
+  <div class="in">
+    <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-res"/></svg>Resultados</p>
+    <h2>Los dos enseñan. El cómic se recuerda más.</h2>
+    <p class="lead">A los siete días, el cómic conservaba el 85 % de lo aprendido y el audio el 75 %.</p>
+    <div class="rs">
+      <div class="big">
+        <b class="cap">Lo aprendido que se conserva a los 7 días</b>
+        <div class="row"><b>Cómic</b><div class="tr"><i class="v1" style="--v:85">85 %</i></div></div>
+        <div class="row"><b>Audio</b><div class="tr"><i class="v2" style="--v:75">75 %</i></div></div>
+      </div>
+      <div class="mini">
+        <div><b>14 de 15</b><span>valoraron con claridad alta el cómic. Con el audio, 8 de 15.</span></div>
+        <div><b>12 de 15</b><span>dijeron que el cómic les ayudó a recordar. Con el audio, 7 de 15.</span></div>
+      </div>
+    </div>
+    <details class="sc">
+      <summary>Ver las puntuaciones de cada momento</summary>
+      <p class="cap">Puntuación media de 0 a 10. <span class="lg lg-c">Cómic</span> <span class="lg lg-a">Audio</span></p>
+      <div class="mrow"><span>Antes</span><div><i class="c" style="--v:36.7">3,67</i><i class="a" style="--v:32.5">3,25</i></div></div>
+      <div class="mrow"><span>Justo después</span><div><i class="c" style="--v:66.7">6,67</i><i class="a" style="--v:63.3">6,33</i></div></div>
+      <div class="mrow"><span>A los 7 días</span><div><i class="c" style="--v:56.7">5,67</i><i class="a" style="--v:47.5">4,75</i></div></div>
+    </details>
+    <h3>Conclusión</h3>
+    <p class="body">Los dos formatos sirvieron para aprender, con una mejora inmediata casi igual. A los siete días el cómic se mantuvo mejor y fue más valorado en claridad, ayuda para recordar e interés. La ventaja es modesta, y el audio también funcionó, sobre todo gracias a la palabra: probablemente lo mejor sea combinarlos.</p>
+    <p class="lim"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-chk"/></svg>Es una muestra pequeña y de conveniencia: los resultados son orientativos.</p>
+  </div>
 </section>
+
+<section id="proceso" class="sec alt t-pro">
+  <div class="in">
+    <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-pro"/></svg>Proceso</p>
+    <h2>Detrás del cómic</h2>
+    <p class="lead">Treinta láminas dibujadas y pintadas a mano, sin inteligencia artificial.</p>
+    <figure class="video">
+      <video controls preload="none" playsinline poster="/assets/img/proceso/poster-timelapse.jpg" aria-label="Timelapse del proceso de pintura del cómic">
+        <source src="/assets/video/timelapse-comic.mp4" type="video/mp4">
+        Tu navegador no admite vídeo. <a href="/assets/video/timelapse-comic.mp4">Descárgalo aquí</a>.
+      </video>
+      <figcaption>Más de hora y media de pintura, resumida en un minuto.</figcaption>
+    </figure>
+    <h3>Las tres fases</h3>
+    <div class="photos">
+      <figure class="photo"><button type="button" data-full="/assets/img/proceso/foto-01.jpg"><img src="/assets/img/proceso/foto-01.jpg" alt="Fase de boceto a lápiz de una lámina" loading="lazy" width="900" height="848"><span class="cap">Lápiz</span></button></figure>
+      <figure class="photo"><button type="button" data-full="/assets/img/proceso/foto-02.jpg"><img src="/assets/img/proceso/foto-02.jpg" alt="Una mano entinta una lámina con un rotulador fino" loading="lazy" width="900" height="848"><span class="cap">Tinta</span></button></figure>
+      <figure class="photo"><button type="button" data-full="/assets/img/proceso/foto-03.jpg"><img src="/assets/img/proceso/foto-03.jpg" alt="Fase de acuarela sobre la lámina entintada" loading="lazy" width="900" height="848"><span class="cap">Acuarela</span></button></figure>
+    </div>
+    <dialog id="lightbox" aria-label="Foto ampliada"><button type="button" class="ib x" id="lbx" aria-label="Cerrar"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg></button><img alt=""><p></p></dialog>
+  </div>
+</section>
+
+<section id="trabajo" class="sec" data-pdf hidden>
+  <div class="in pdf">
+    <div>
+      <svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-doc"/></svg>
+      <h2>El trabajo completo</h2>
+      <p class="lead">Si quieres ver el método, los datos y las conclusiones con todo detalle, lee el trabajo de investigación entero.</p>
+    </div>
+    <a class="btn b-azul" href="/assets/docs/trabajo-de-investigacion.pdf"><svg class="i" width="20" height="20" aria-hidden="true"><use href="#i-doc"/></svg>Abrir el PDF</a>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <div class="foot">
-    <div><b>Cloe Monté Sihuro</b><br>La Vall · Curso 2026-2027</div>
-    <div class="small">Cómic hecho a mano, sin inteligencia artificial.<br>Tipografía Open Sauce Sans (licencia OFL).</div>
+<footer class="foot">
+  <div class="in">
+    <p><b>Cloe Monté Sihuro</b> · La Vall · Curso 2026-2027</p>
+    <p>Cómic hecho a mano, sin inteligencia artificial. Tipografía Open Sauce Sans (licencia OFL). Solo contamos visitas, sin cookies.</p>
   </div>
 </footer>
+
+<p class="toast" id="toast" role="status"></p>
 <script src="/assets/js/main.js" defer></script>
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

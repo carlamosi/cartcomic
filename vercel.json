@@ -14,7 +14,7 @@
       ]
     },
     {
-      "source": "/assets/(css|js|img)/(.*)",
+      "source": "/assets/(css|js|img|audio|video)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

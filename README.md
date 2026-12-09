@@ -1,4 +1,4 @@
-# Cómic o audio · CAR-T
+# CAR-T a mano
 
 Web del Treball de Recerca «¿Se entiende mejor en cómic o en audio?» de Cloe Monté Sihuro (se abre desde un código QR, pensada para móvil). Sitio estático, sin build ni dependencias. URL final: **https://cartcomic.vercel.app**
 

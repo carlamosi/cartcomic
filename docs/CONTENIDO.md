@@ -1,8 +1,10 @@
 # Contenido de la web
 
-Fuente única: el trabajo final (`TR_final.pdf`, texto en `fuente/TR.md` del proyecto). Esta web muestra solo el cómic, el proceso y un resumen del estudio. **No** incluye tutora, agradecimientos, audio ni PDF descargable (el PDF actual nombra a la tutora).
+Fuente única: el trabajo final (`TR_final.pdf`). La web muestra cómic, audio, resumen del estudio y proceso. **No** incluye tutora ni agradecimientos.
 
-- `public/assets/img/comic/lamina-01..30.jpg` — las 30 láminas (títulos en `main.js`, array `T`)
-- `public/assets/video/timelapse-comic.mp4` + `public/assets/img/proceso/poster-timelapse.jpg` — timelapse (3 láminas, ~1 min)
-- `public/assets/img/proceso/foto-01..03.jpg` — lápiz, entintado, acuarela
-- Pendiente: audio (`index.html`, sección Estudio) cuando haya MP3; PDF final sin tutora si se quiere ofrecer
+- `public/assets/img/comic/lamina-01..30.jpg` — láminas (títulos en `main.js`, array `T`; capítulos `B`)
+- `public/assets/audio/audio-tr.m4a` — audio (5:00; el reproductor lee la duración real)
+- `public/assets/img/hero/` — recortes de la portada (webp con alpha)
+- `public/assets/video/timelapse-comic.mp4` + `img/proceso/` — timelapse y fotos
+- PDF: al crear `public/assets/docs/trabajo-de-investigacion.pdf` (sin tutora ni agradecimientos) aparece solo el acceso en la web
+- Visitas: Vercel Web Analytics (hay que activarlo en el panel de Vercel → Analytics)
