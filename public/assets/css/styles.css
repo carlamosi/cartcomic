@@ -9,7 +9,7 @@
   --b1:#99cad7;--b2:#e6a39a;--b3:#d6c3e2;--b4:#9eccba;--b5:#d0d4a3;
   --ease:cubic-bezier(.2,.8,.2,1);--px:clamp(20px,5vw,72px);--r-g:16px;--r-m:12px;--r-p:10px;
   --nav:60px;
-  color-scheme:light dark;
+  color-scheme:light;
 }
 /* Cada tramo: tono (de la lámina), lavado (fondo) y profundo (texto e iconos) */
 .t-com{--t:#99cad7;--l:#e2f1f5;--d:#1f6f84}
@@ -17,15 +17,6 @@
 .t-exp{--t:#9eccba;--l:#e0f1e9;--d:#25664c}
 .t-res{--t:#e6a39a;--l:#fbe6e2;--d:#9f3c31}
 .t-pro{--t:#d0d4a3;--l:#eef0d9;--d:#59661f}
-@media(prefers-color-scheme:dark){
-  :root{--tinta:#eef3f5;--piz:#9fb2bb;--lin:#24343c;--fondo:#0f1a20;--niebla:#13232b}
-  .t-com{--d:#99cad7;--l:color-mix(in srgb,#1f6f84 26%,#0f1a20)}
-  .t-aud{--d:#e0c8a0;--l:color-mix(in srgb,#8a5a0f 30%,#0f1a20)}
-  .t-exp{--d:#9eccba;--l:color-mix(in srgb,#25664c 30%,#0f1a20)}
-  .t-res{--d:#e6a39a;--l:color-mix(in srgb,#9f3c31 30%,#0f1a20)}
-  .t-pro{--d:#d0d4a3;--l:color-mix(in srgb,#59661f 32%,#0f1a20)}
-}
-
 *,*::before,*::after{box-sizing:border-box}
 *{margin:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--nav) + 8px)}
@@ -101,7 +92,6 @@ section{padding:clamp(48px,8vw,96px) var(--px)}
 .gl{background:none;border:0;padding:0;border-bottom:2px dotted var(--azul);color:inherit;cursor:help}
 .gl[aria-expanded=true]{background:var(--l)}
 .gdef{margin-top:22px;background:#e2f1f5;color:#12212a;border-radius:var(--r-m);padding:14px 18px;font-size:16px}
-@media(prefers-color-scheme:dark){.gdef{background:color-mix(in srgb,#1f6f84 26%,#0f1a20);color:var(--tinta)}}
 
 /* Visor del cómic */
 .vw{position:relative}

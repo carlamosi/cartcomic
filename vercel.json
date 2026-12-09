@@ -14,7 +14,16 @@
       ]
     },
     {
-      "source": "/assets/(css|js|img|audio|video)/(.*)",
+      "source": "/assets/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(img|audio|video)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
