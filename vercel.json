@@ -50,16 +50,6 @@
       "source": "/comic",
       "destination": "/#comic",
       "permanent": false
-    },
-    {
-      "source": "/audio",
-      "destination": "/#formatos",
-      "permanent": false
-    },
-    {
-      "source": "/pdf",
-      "destination": "/assets/docs/comic-o-audio.pdf",
-      "permanent": false
     }
   ]
 }

@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const pub = fileURLToPath(new URL('../public/', import.meta.url));
 const files = ['index.html', '404.html', 'assets/js/main.js', 'assets/css/styles.css'];
 const refs = new Set(['/assets/img/og.jpg', '/assets/img/comic/lamina-17.jpg']);
-for (let k = 1; k <= 21; k++) refs.add(`/assets/img/comic/lamina-${String(k).padStart(2, '0')}.jpg`);
+for (let k = 1; k <= 30; k++) refs.add(`/assets/img/comic/lamina-${String(k).padStart(2, '0')}.jpg`);
 for (const f of files) for (const m of readFileSync(pub + f, 'utf8').matchAll(/\/(?:assets\/[\w\-./]+|favicon\.svg)/g)) if (/\.\w+$/.test(m[0])) refs.add(m[0]);
 const optional = /^\/assets\/(img\/(comic|proceso)\/|audio\/|video\/|docs\/|img\/og\.jpg)/;
 const bad = [], pending = [];

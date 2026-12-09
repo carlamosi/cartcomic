@@ -1,8 +1,6 @@
 /* Cómic o audio · interacciones. Sin dependencias. */
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = id => document.getElementById(id);
-const live = location.protocol.startsWith('http');
-const missing = (url, fn) => live && fetch(url, { method: 'HEAD' }).then(r => r.ok, () => false).then(ok => { if (!ok) fn(); });
 
 /* Aparición escalonada. Al terminar se retira .reveal para que el hover responda al instante. */
 const countUp = (el, wait) => {
@@ -53,32 +51,11 @@ const onScroll = () => {
 addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(onScroll); } }, { passive: true });
 onScroll();
 
-/* Imágenes reales en lugar de marcadores, en cuanto existan */
-document.querySelectorAll('[data-img]').forEach(ph => {
-  const im = new Image();
-  im.onload = () => { im.className = 'pic'; im.alt = ph.dataset.alt || ''; ph.replaceWith(im); };
-  im.src = ph.dataset.img;
-});
-
-/* Vídeo, audio y PDF: si aún no están subidos, avisan en lugar de fallar */
-const vid = document.querySelector('.video video');
-if (vid) missing(vid.querySelector('source').getAttribute('src'), () => {
-  const d = document.createElement('div'); d.className = 'ph ph--video'; d.innerHTML = '<span>Vídeo disponible próximamente</span>'; vid.replaceWith(d);
-});
-const aud = document.querySelector('audio');
-if (aud) missing(aud.getAttribute('src'), () => {
-  const s = document.createElement('span'); s.className = 'note'; s.textContent = 'Audio disponible próximamente.'; aud.parentElement.replaceChildren(s);
-});
-const pdf = document.querySelector('a[download]');
-if (pdf) missing(pdf.getAttribute('href'), () => {
-  pdf.removeAttribute('href'); pdf.removeAttribute('download'); pdf.setAttribute('aria-disabled', 'true'); pdf.textContent = 'PDF disponible próximamente';
-});
-
 /* Visor del cómic */
 (() => {
 const v = $('viewer'); if (!v) return;
-const T = ['Nuestro sistema de defensa','El reconocimiento','Pero a veces se equivoca','Autoinmunidad','No todas son iguales','No es solo la piel','Tres protagonistas','Vasos sanguíneos','El fibroblasto','La célula B','¿Qué es CD19?','Una idea que ya existe','¿Qué es una célula T?','El receptor CAR','Pasos del tratamiento (2 y 3)','Pasos del tratamiento (4 y 5)','La búsqueda','¡Reconocimiento!','¿Y qué tiene que ver esto con la esclerodermia?','La gran pregunta','El final'];
-const B = [[1,3],[4,9],[10,12],[13,18],[19,21]];
+const T = ["Portada", "Nuestro sistema de defensa", "El reconocimiento", "Pero a veces se equivoca", "Autoinmunidad", "No todas son iguales", "¿Qué es la esclerosis sistémica?", "No es solo la piel", "Tres protagonistas", "Vasos sanguíneos", "La célula B", "¿Qué es CD19?", "El fibroblasto", "Todo está conectado", "Una idea que ya existe", "¿Qué es una célula T?", "El receptor CAR", "Pasos 1: obtención de linfocitos T", "Pasos 2 y 3: modificación y expansión", "Pasos 4 y 5: linfodepleción e infusión", "La búsqueda", "¡Reconocimiento!", "La limpieza y el reinicio", "¿Y qué tiene que ver con la esclerodermia?", "Lo que hay hoy", "Esto todavía se está estudiando", "La gran pregunta", "El final", "Créditos y código QR", "Contraportada"];
+const B = [[2,6],[7,14],[15,17],[18,23],[24,28]];
 const stage = $('stage'), prev = $('prev'), next = $('next'), count = $('count'), fill = $('fill'), th = $('thumbs'), fs = $('fs');
 const n = T.length, src = k => `/assets/img/comic/lamina-${String(k + 1).padStart(2, '0')}.jpg`;
 let i = 0, started = false;
@@ -119,13 +96,15 @@ let x0 = null;
 stage.addEventListener('pointerdown', e => x0 = e.clientX);
 stage.addEventListener('pointercancel', () => x0 = null);
 stage.addEventListener('pointerup', e => { if (x0 === null) return; const d = e.clientX - x0; x0 = null; if (Math.abs(d) > 50) show(i + (d < 0 ? 1 : -1)); });
-if (v.requestFullscreen) {
-  fs.onclick = () => document.fullscreenElement ? document.exitFullscreen() : v.requestFullscreen();
-  document.addEventListener('fullscreenchange', () => {
-    const on = document.fullscreenElement === v;
-    fs.textContent = on ? '⤡' : '⤢'; fs.setAttribute('aria-label', on ? 'Salir de pantalla completa' : 'Pantalla completa');
-  });
-} else fs.hidden = true;
+const full = on => {
+  v.classList.toggle('full', on); document.body.classList.toggle('noscroll', on);
+  fs.textContent = on ? '✕' : '⤢'; fs.setAttribute('aria-label', on ? 'Cerrar vista ampliada' : 'Ampliar');
+};
+fs.onclick = () => full(!v.classList.contains('full'));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && v.classList.contains('full')) full(false); });
+const hint = $('hint');
+const hide = () => hint && hint.classList.add('gone');
+stage.addEventListener('pointerdown', hide, { once: true }); v.addEventListener('keydown', hide, { once: true });
 show(0);
 })();
 

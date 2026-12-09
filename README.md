@@ -1,6 +1,6 @@
 # Cómic o audio · CAR-T
 
-Web del Treball de Recerca de Cloe Monté Sihuro. Sitio estático, sin build ni dependencias. URL final: **https://cartcomic.vercel.app**
+Web del Treball de Recerca «¿Se entiende mejor en cómic o en audio?» de Cloe Monté Sihuro (se abre desde un código QR, pensada para móvil). Sitio estático, sin build ni dependencias. URL final: **https://cartcomic.vercel.app**
 
 ## Publicar (una sola vez)
 1. Crea un repositorio vacío en GitHub llamado `cartcomic` y, dentro de esta carpeta:
@@ -12,7 +12,7 @@ Web del Treball de Recerca de Cloe Monté Sihuro. Sitio estático, sin build ni 
 3. Desde ahora, cada `git push` a `main` se despliega solo. Agrupa varios cambios en un solo push.
 
 ## Enlaces cortos
-`/comic` · `/audio` · `/pdf`
+`/comic`
 
 ## Local
 `npm run dev` (http://localhost:3000) · `npm run check` revisa que todas las rutas existen antes de hacer push

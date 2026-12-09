@@ -1,17 +1,8 @@
-# Pendiente de rellenar
+# Contenido de la web
 
-## Cómic interactivo
-- [ ] 21 láminas en `public/assets/img/comic/lamina-01.jpg` … `lamina-21.jpg` (nombre con dos cifras; unos 1600 px de ancho y menos de 300 KB cada una)
+Fuente única: el trabajo final (`TR_final.pdf`, texto en `fuente/TR.md` del proyecto). Esta web muestra solo el cómic, el proceso y un resumen del estudio. **No** incluye tutora, agradecimientos, audio ni PDF descargable (el PDF actual nombra a la tutora).
 
-## Proceso
-- [ ] Vídeo timelapse: `public/assets/video/timelapse-comic.mp4` (menos de 50 MB) y su portada `public/assets/img/proceso/poster-timelapse.jpg`
-- [ ] Fotos del proceso: `public/assets/img/proceso/foto-01.jpg` … `foto-06.jpg` (en `index.html`, cambiar los textos `[Describir la foto…]` por una descripción real)
-
-## Estudio y resto
-- [ ] Textos entre `[corchetes]` en `public/index.html`
-- [ ] Portada: `public/assets/img/comic/lamina-17.jpg` (la misma lámina 17, no hace falta duplicarla)
-- [ ] Audio: `public/assets/audio/audio-car-t.mp3`
-- [ ] PDF: `public/assets/docs/comic-o-audio.pdf`
-- [ ] Gráficos de las figuras 4 a 7
-- [x] Imagen para redes: `public/assets/img/og.jpg` (provisional, ya generada; sustitúyela si quieres por una lámina)
-- [ ] La URL ya es `https://cartcomic.vercel.app`; si Vercel te da otra, cámbiala en `index.html`, `robots.txt` y `sitemap.xml`
+- `public/assets/img/comic/lamina-01..30.jpg` — las 30 láminas (títulos en `main.js`, array `T`)
+- `public/assets/video/timelapse-comic.mp4` + `public/assets/img/proceso/poster-timelapse.jpg` — timelapse (3 láminas, ~1 min)
+- `public/assets/img/proceso/foto-01..03.jpg` — lápiz, entintado, acuarela
+- Pendiente: audio (`index.html`, sección Estudio) cuando haya MP3; PDF final sin tutora si se quiere ofrecer
