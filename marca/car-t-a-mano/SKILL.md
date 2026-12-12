@@ -1,14 +1,25 @@
 ---
 name: car-t-a-mano
-description: Identidad de marca «CAR-T a mano» del Treball de Recerca de Cloe Monté Sihuro (cómic frente a audio sobre la terapia CAR-T). Úsala siempre que haya que crear diapositivas, pósters, documentos o cualquier pieza de este trabajo, sobre todo la presentación de la defensa.
+description: Marca «CAR-T a mano» (TR cómic frente a audio sobre CAR-T). Úsala para diapositivas, pósters o documentos de este trabajo, sobre todo la presentación de la defensa.
 ---
 
 # CAR-T a mano · identidad de marca
 
 Todo lo necesario está en esta carpeta. No inventes colores, fuentes, cifras ni ilustraciones: usa los de aquí.
 
+## Cómo hacer las diapositivas
+
+1. Pregunta en qué idioma es la defensa (castellano o catalán) y cuántos minutos dura. Los textos de aquí están en castellano.
+2. Parte de `assets/plantilla/defensa-car-t.pptx`: 12 diapositivas ya montadas, con notas del orador, colores y fuentes en el tema y la gráfica de líneas editable. Edítala en vez de empezar de cero.
+3. Elige ilustraciones con `references/catalogo.md` y cifras solo de `references/datos.md`.
+4. Antes de entregar, mira cada diapositiva renderizada: nada cortado ni solapado.
+
 - `references/datos.md`: pregunta, método, resultados, límites y conclusión. Única fuente de cifras.
 - `references/diapositivas.md`: plantilla 16:9, composiciones y guion de la defensa.
+- `references/catalogo.md`: qué hay en cada lámina y personaje.
+- `references/memoria.pdf`: el trabajo completo (22 páginas), para detalles y bibliografía.
+- `assets/plantilla/`: presentación base en PowerPoint.
+- `assets/iconos/`, `assets/qr/`: iconos de bloque y QR a la web.
 - `assets/logo/`: símbolo y logotipo (SVG y PNG).
 - `assets/fuentes/`: Open Sauce Sans (TTF, licencia OFL).
 - `assets/laminas/`, `assets/personajes/`, `assets/proceso/`, `assets/portada/`: ilustraciones y fotos originales.
@@ -57,11 +68,11 @@ Cada bloque tiene un fondo (lavado) y un color profundo para su etiqueta e icono
 | Resultados | `#fbe6e2` | `#9f3c31` |
 | Proceso | `#eef0d9` | `#59661f` |
 
-**En gráficas:** cómic en azul, grueso; audio en gris, fino. Ejes desde cero, valor escrito junto al dato, sin 3D ni tartas. Solo tema claro.
+**En gráficas:** cómic en azul, grueso; audio en gris, fino. El gris audio es solo para marcas: las cifras y textos del audio van en Pizarra, por contraste. Ejes desde cero, valor escrito junto al dato, sin 3D ni tartas. Solo tema claro.
 
 ## 4. Tipografía
 
-Open Sauce Sans, y ninguna otra. 800 en titulares y cifras grandes (tracking -3 %), 600 en subtítulos y etiquetas, 400 en texto. Alineado a la izquierda. Frases en mayúscula inicial, nunca etiquetas en MAYÚSCULAS.
+Open Sauce Sans, y ninguna otra. 800 en titulares y cifras grandes (tracking -3 %), 600 en subtítulos y etiquetas, 400 en texto. Alineado a la izquierda. En PowerPoint cada peso es una familia: «Open Sauce Sans», «Open Sauce Sans SemiBold» y «Open Sauce Sans ExtraBold» (sin activar negrita). La fuente no tiene ≈ → ✓ ↑: escríbelo con palabras o usa un icono. Frases en mayúscula inicial, nunca etiquetas en MAYÚSCULAS.
 
 ## 5. Imagen
 
