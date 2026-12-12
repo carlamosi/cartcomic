@@ -299,8 +299,3 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
   $('lbx').onclick = () => lb.close();
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 })();
-
-/* Al existir el archivo, el aviso "pronto" se cambia por los enlaces al PDF */
-fetch('/assets/docs/trabajo-de-investigacion.pdf', { method: 'HEAD' })
-  .then(r => { if (r.ok && /pdf/.test(r.headers.get('content-type') || '')) document.querySelectorAll('[data-pdf],[data-nopdf]').forEach(el => el.hidden = !el.hidden); })
-  .catch(() => {});

@@ -204,7 +204,6 @@ dialog .x{position:absolute;right:8px;top:8px;background:rgba(15,26,32,.7);borde
 .pdf svg.i{color:var(--azul)}
 .pdf h2{margin-top:10px}
 .pdf .lead{margin-bottom:0}
-.pronto{border:2px dashed var(--lin);color:var(--piz)}
 .foot{padding:36px var(--px) 48px;border-top:1px solid var(--lin);color:var(--piz);font-size:15px}
 .foot .in{display:grid;gap:6px}
 .foot b{color:var(--tinta)}
