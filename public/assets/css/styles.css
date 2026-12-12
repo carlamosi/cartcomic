@@ -310,3 +310,6 @@ dialog .x{position:absolute;right:8px;top:8px;background:rgba(15,26,32,.7);borde
 }
 .intro{margin:10px 2px 0;font-size:16px;line-height:1.45;text-align:center}
 .view.full .zm,.view.full .intro{display:none}
+.pdf .cta{display:flex;align-items:center;gap:20px}
+.pdf .btn svg.i{color:inherit}
+.pdf .cta .lnk{margin:0}
