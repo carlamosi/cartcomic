@@ -116,7 +116,7 @@ Para alguien que llega desde el QR sin contexto: primero entiende la pregunta, l
 | 1 | Portada | Una pregunta y una frase que sitúa. Nadie necesita saber medicina para empezar | Blanco |
 | 2 | Tres ideas | Autoinmunidad, CAR-T y esclerosis sistémica, una línea cada una | Blanco |
 | 3 | Cómic | Treinta láminas, de lo general a lo particular. Aquí se aprende | Cómic |
-| 4 | Audio | El mismo contenido por otra vía: unos 7 minutos con una sola voz | Audio |
+| 4 | Audio | El mismo contenido por otra vía: unos 5 minutos con una sola voz | Audio |
 | 5 | Experimento | Cómo se comparó: 30 personas, dos grupos, tres momentos | Experimento |
 | 6 | Resultados y conclusión | El cómic gana en recuerdo y claridad, con sus límites | Resultados |
 | 7 | Proceso | Detrás del cómic: timelapse, lápiz, tinta y acuarela, sin IA | Proceso |
