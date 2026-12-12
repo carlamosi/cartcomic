@@ -38,22 +38,31 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
   });
 })();
 
-/* Glosario */
+/* Glosario: se ve al pasar el ratón, al enfocar o al tocar */
 (() => {
-  const box = $('gdef'); let open = null;
-  document.querySelectorAll('.gl').forEach(b => {
+  const box = $('gdef'), words = [...document.querySelectorAll('.gl')]; let open = null;
+  const hide = () => { if (!open) return; open.setAttribute('aria-expanded', 'false'); open.removeAttribute('aria-describedby'); open = null; box.hidden = true; };
+  const show = b => {
+    if (open === b) return;
+    hide(); open = b;
+    b.setAttribute('aria-expanded', 'true'); b.setAttribute('aria-describedby', 'gdef');
+    const t = document.createElement('b'); t.textContent = b.textContent;
+    box.replaceChildren(t, ' ' + b.dataset.def); box.hidden = false;
+    const p = box.parentElement.getBoundingClientRect(), r = b.getBoundingClientRect();
+    box.style.left = Math.max(0, Math.min(r.left - p.left + r.width / 2 - box.offsetWidth / 2, p.width - box.offsetWidth)) + 'px';
+    box.style.top = r.bottom - p.top + 8 + 'px';
+  };
+  words.forEach(b => {
     b.setAttribute('aria-expanded', 'false');
-    b.addEventListener('click', () => {
-      const same = open === b;
-      if (open) open.setAttribute('aria-expanded', 'false');
-      open = same ? null : b;
-      box.hidden = same;
-      if (same) return;
-      b.setAttribute('aria-expanded', 'true');
-      const t = document.createElement('b'); t.textContent = b.textContent;
-      box.replaceChildren(t, ' ' + b.dataset.def);
-    });
+    b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(b); });
+    b.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hide(); });
+    b.addEventListener('focus', () => show(b));
+    b.addEventListener('blur', hide);
+    b.addEventListener('click', () => show(b));
   });
+  document.addEventListener('pointerdown', e => { if (!words.includes(e.target)) hide(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  addEventListener('resize', hide);
 })();
 
 /* Visor del cómic */
@@ -226,7 +235,7 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 })();
 
-/* El PDF solo aparece si el archivo existe */
+/* Al existir el archivo, el aviso "pronto" se cambia por los enlaces al PDF */
 fetch('/assets/docs/trabajo-de-investigacion.pdf', { method: 'HEAD' })
-  .then(r => { if (r.ok && /pdf/.test(r.headers.get('content-type') || '')) document.querySelectorAll('[data-pdf]').forEach(el => el.hidden = false); })
+  .then(r => { if (r.ok && /pdf/.test(r.headers.get('content-type') || '')) document.querySelectorAll('[data-pdf],[data-nopdf]').forEach(el => el.hidden = !el.hidden); })
   .catch(() => {});

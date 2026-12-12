@@ -69,7 +69,7 @@
 <section id="inicio" class="hero t-com">
   <div class="in">
     <div class="copy">
-      <p class="kick"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-def"/></svg>Trabajo de investigación de Cloe Monté</p>
+      <p class="kick"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-def"/></svg>Treball de Recerca · Cloe Monté Sihuro</p>
       <h1>La terapia <span class="nb">CAR-T</span>, contada en cómic y en audio.</h1>
       <p class="lead">Dibujé un cómic y grabé un audio sobre la misma terapia. Los probé con 30 personas para saber cuál se entiende y se recuerda mejor.</p>
       <div class="cta">
@@ -93,7 +93,7 @@
       <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-cel"/></svg><b>CAR-T</b><p>Se toman defensas del propio paciente, se les enseña a reconocer una <button type="button" class="gl" data-def="La proteína que la CAR-T aprende a reconocer. Aquí es CD19, que está en la superficie de las células B.">diana</button> y se devuelven al cuerpo.</p></li>
       <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-dia"/></svg><b>Esclerosis sistémica</b><p>Una enfermedad autoinmune que endurece la piel y daña órganos. Es donde se investiga esta terapia.</p></li>
     </ul>
-    <p class="gdef" id="gdef" role="status" hidden></p>
+    <p class="gdef" id="gdef" role="tooltip" hidden></p>
   </div>
 </section>
 
@@ -193,6 +193,7 @@
     <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-pro"/></svg>Proceso</p>
     <h2>Detrás del cómic</h2>
     <p class="lead">Treinta láminas dibujadas y pintadas a mano, sin inteligencia artificial.</p>
+    <div class="proc">
     <figure class="video">
       <video controls preload="none" playsinline poster="/assets/img/proceso/poster-timelapse.jpg" aria-label="Timelapse del proceso de pintura del cómic">
         <source src="/assets/video/timelapse-comic.mp4" type="video/mp4">
@@ -200,24 +201,28 @@
       </video>
       <figcaption>Más de hora y media de pintura, resumida en un minuto.</figcaption>
     </figure>
+    <div>
     <h3>Las tres fases</h3>
     <div class="photos">
       <figure class="photo"><button type="button" data-full="/assets/img/proceso/foto-01.jpg"><img src="/assets/img/proceso/foto-01.jpg" alt="Fase de boceto a lápiz de una lámina" loading="lazy" width="900" height="848"><span class="cap">Lápiz</span></button></figure>
       <figure class="photo"><button type="button" data-full="/assets/img/proceso/foto-02.jpg"><img src="/assets/img/proceso/foto-02.jpg" alt="Una mano entinta una lámina con un rotulador fino" loading="lazy" width="900" height="848"><span class="cap">Tinta</span></button></figure>
       <figure class="photo"><button type="button" data-full="/assets/img/proceso/foto-03.jpg"><img src="/assets/img/proceso/foto-03.jpg" alt="Fase de acuarela sobre la lámina entintada" loading="lazy" width="900" height="848"><span class="cap">Acuarela</span></button></figure>
     </div>
+    </div>
+    </div>
     <dialog id="lightbox" aria-label="Foto ampliada"><button type="button" class="ib x" id="lbx" aria-label="Cerrar"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg></button><img alt=""><p></p></dialog>
   </div>
 </section>
 
-<section id="trabajo" class="sec" data-pdf hidden>
+<section id="trabajo" class="sec">
   <div class="in pdf">
     <div>
       <svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-doc"/></svg>
       <h2>El trabajo completo</h2>
       <p class="lead">Si quieres ver el método, los datos y las conclusiones con todo detalle, lee el trabajo de investigación entero.</p>
     </div>
-    <a class="btn b-azul" href="/assets/docs/trabajo-de-investigacion.pdf"><svg class="i" width="20" height="20" aria-hidden="true"><use href="#i-doc"/></svg>Abrir el PDF</a>
+    <span class="btn pronto" data-nopdf>PDF disponible pronto</span>
+    <a class="btn b-azul" data-pdf hidden href="/assets/docs/trabajo-de-investigacion.pdf"><svg class="i" width="20" height="20" aria-hidden="true"><use href="#i-doc"/></svg>Abrir el PDF</a>
   </div>
 </section>
 
@@ -226,7 +231,6 @@
 <footer class="foot">
   <div class="in">
     <p><b>Cloe Monté Sihuro</b> · La Vall · Curso 2026-2027</p>
-    <p>Cómic hecho a mano, sin inteligencia artificial. Tipografía Open Sauce Sans (licencia OFL). Solo contamos visitas, sin cookies.</p>
   </div>
 </footer>
 
