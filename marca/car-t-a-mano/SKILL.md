@@ -10,17 +10,16 @@ Todo lo necesario está en esta carpeta. No inventes colores, fuentes, cifras ni
 ## Cómo hacer las diapositivas
 
 1. Pregunta en qué idioma es la defensa (castellano o catalán) y cuántos minutos dura. Los textos de aquí están en castellano.
-2. Parte de `assets/plantilla/defensa-car-t.pptx`: 12 diapositivas ya montadas, con notas del orador, colores y fuentes en el tema y todo en piezas sueltas editables. Edítala en vez de empezar de cero. Si va a Canva, sigue `references/canva.md`.
+2. No hay plantilla ni diapositivas de ejemplo: diseña la presentación desde cero con esta identidad y `references/diapositivas.md`. Entrégala en `.pptx` y sigue `references/canva.md` para que todo quede editable.
 3. Elige ilustraciones con `references/catalogo.md` y cifras solo de `references/datos.md`.
 4. Antes de entregar, mira cada diapositiva renderizada: nada cortado ni solapado.
 
 - `references/datos.md`: pregunta, método, resultados, límites y conclusión. Única fuente de cifras.
-- `references/diapositivas.md`: plantilla 16:9, composiciones y guion de la defensa.
+- `references/diapositivas.md`: formato, márgenes y tamaños de letra para diapositivas.
 - `references/catalogo.md`: qué hay en cada lámina y personaje.
 - `references/web.md`: identidad completa de la web (color por sección, tipografía, iconos, componentes, movimiento, accesibilidad); CSS en `assets/web/`.
 - `references/canva.md`: cómo llevarlo a Canva sin que se rompa.
 - `references/memoria.pdf`: el trabajo completo (22 páginas), para detalles y bibliografía.
-- `assets/plantilla/`: presentación base en PowerPoint.
 - `assets/iconos/`, `assets/qr/`: iconos de bloque y QR a la web.
 - `assets/logo/`: símbolo y logotipo (SVG y PNG).
 - `assets/fuentes/`: Open Sauce Sans (TTF, licencia OFL).
