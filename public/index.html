@@ -20,8 +20,9 @@
 <meta name="color-scheme" content="light">
 <meta name="author" content="Cloe Monté Sihuro">
 <link rel="canonical" href="https://cartcomic.vercel.app/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preload" href="/assets/fonts/open-sauce-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/open-sauce-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/styles.css">
@@ -55,7 +56,7 @@
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="bar">
-  <a class="brand" href="#inicio"><img src="/favicon.svg" width="28" height="28" alt="">CAR-T a mano</a>
+  <a class="brand" href="#inicio"><img src="/icon-192.png?v=2" width="28" height="28" alt="">CAR-T a mano</a>
   <nav class="menu" aria-label="Secciones">
     <a class="t-com" href="#comic"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-com"/></svg><em>Cómic</em></a>
     <a class="t-aud" href="#audio"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-aud"/></svg><em>Audio</em></a>
@@ -95,7 +96,6 @@
       <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-cel"/></svg><b>CAR-T</b><p>Se toman defensas del propio paciente, se les enseña a reconocer una <button type="button" class="gl" data-def="La proteína que la CAR-T aprende a reconocer. Aquí es CD19, que está en la superficie de las células B.">diana</button> y se devuelven al cuerpo.</p></li>
       <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-dia"/></svg><b>Esclerosis sistémica</b><p>Una enfermedad autoinmune que endurece la piel y daña órganos. Es donde se investiga esta terapia.</p></li>
     </ul>
-    <p class="gdef" id="gdef" role="tooltip" hidden></p>
   </div>
 </section>
 
@@ -134,10 +134,10 @@
     <ul class="cast" tabindex="0" aria-labelledby="quien">
       <li style="--bg:#eef0d9"><img src="/assets/img/personajes/macrofago.webp" width="300" height="422" alt="" loading="lazy"><b>Macrófago</b><p>Limpia: recoge los restos de las células B eliminadas.</p></li>
       <li style="--bg:#e0f1e9"><img src="/assets/img/personajes/celula-t.webp" width="263" height="440" alt="" loading="lazy"><b>Célula T</b><p>Defiende el cuerpo. En el laboratorio se convierte en <span class="nb">CAR-T</span>.</p></li>
-      <li style="--bg:#efe8f4"><img src="/assets/img/personajes/celula-b.webp" width="283" height="440" alt="" loading="lazy"><b>Célula B</b><p>Fabrica anticuerpos. En la esclerodermia puede activarse de forma anormal.</p></li>
+      <li style="--bg:#efe8f4"><img src="/assets/img/personajes/celula-b.webp" width="283" height="440" alt="" loading="lazy"><b>Célula B</b><p>Fabrica <button type="button" class="gl" data-def="Proteínas que fabrica la célula B para reconocer y marcar lo que el cuerpo debe eliminar.">anticuerpos</button>. En la <button type="button" class="gl" data-def="Otro nombre de la esclerosis sistémica: del griego skleros (duro) y derma (piel), piel dura.">esclerodermia</button> puede activarse de forma anormal.</p></li>
       <li style="--bg:#fbe6e2"><img src="/assets/img/personajes/vasos.webp" width="242" height="440" alt="" loading="lazy"><b>Vasos sanguíneos</b><p>Sufren daños y llega menos sangre y oxígeno a los tejidos.</p></li>
-      <li style="--bg:#f6eedf"><img src="/assets/img/personajes/fibroblasto.webp" width="189" height="440" alt="" loading="lazy"><b>Fibroblasto</b><p>Fabrica el soporte de los tejidos. Con demasiado colágeno, se endurecen.</p></li>
-      <li style="--bg:#e2f1f5"><img src="/assets/img/personajes/car-t.webp" width="256" height="420" alt="" loading="lazy"><b>CAR-T</b><p>Una célula T con un receptor nuevo que reconoce la diana CD19.</p></li>
+      <li style="--bg:#f6eedf"><img src="/assets/img/personajes/fibroblasto.webp" width="189" height="440" alt="" loading="lazy"><b>Fibroblasto</b><p>Fabrica el soporte de los tejidos. Con demasiado <button type="button" class="gl" data-def="Proteína que da firmeza y soporte a la piel y a otros tejidos. En exceso, los endurece.">colágeno</button>, se endurecen.</p></li>
+      <li style="--bg:#e2f1f5"><img src="/assets/img/personajes/car-t.webp" width="256" height="420" alt="" loading="lazy"><b>CAR-T</b><p>Una célula T con un <button type="button" class="gl" data-def="Molécula de la superficie de una célula que reconoce a otra molécula, como una cerradura reconoce su llave.">receptor</button> nuevo que reconoce la diana <button type="button" class="gl" data-def="Proteína de la superficie de las células B. Es la diana de la CAR-T.">CD19</button>.</p></li>
     </ul>
   </div>
 </section>
@@ -163,7 +163,7 @@
   <div class="in">
     <p class="k"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-exp"/></svg>Experimento</p>
     <h2>Cómo lo comprobé</h2>
-    <p class="lead">La pregunta: ¿se entiende mejor en cómic o en audio? Mi hipótesis: los dos servirán para entender, pero una semana después el cómic se recordará más.</p>
+    <p class="lead">La pregunta: ¿se entiende mejor en cómic o en audio? Mi <button type="button" class="gl" data-def="Respuesta que se propone antes de comprobarla con el experimento.">hipótesis</button>: los dos servirán para entender, pero una semana después el cómic se recordará más.</p>
     <ul class="trio">
       <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-per"/></svg><b>30 personas, dos grupos</b><p>15 recibieron el cómic y 15 el audio.</p></li>
       <li><svg class="i" width="30" height="30" aria-hidden="true"><use href="#i-com"/></svg><b>Dos formatos</b><p>El cómic son 30 láminas pintadas a acuarela, en cinco bloques. El audio cuenta lo mismo con una sola voz.</p></li>
@@ -224,7 +224,7 @@
     </div>
     <h3>Conclusión: gana el cómic</h3>
     <p class="body">Para explicar la terapia CAR-T, <strong>el cómic funcionó mejor que el audio</strong>. Nada más terminar se había aprendido casi lo mismo, pero a la semana el cómic conservaba el 85 % y el audio el 75 %. Además, se entendió con más claridad, ayudó más a recordar y despertó más interés. Si hay que elegir un formato para que una explicación se quede, es el cómic.</p>
-    <p class="lim"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-chk"/></svg>Es una muestra pequeña y de conveniencia: los resultados son orientativos.</p>
+    <p class="lim"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-chk"/></svg>Es una <button type="button" class="gl" data-def="Grupo de personas elegidas por ser fáciles de reunir, no al azar. Por eso puede no representar a toda la población.">muestra de conveniencia</button> pequeña: los resultados son orientativos.</p>
   </div>
 </section>
 
@@ -239,7 +239,7 @@
         <source src="/assets/video/timelapse-comic.mp4" type="video/mp4">
         Tu navegador no admite vídeo. <a href="/assets/video/timelapse-comic.mp4">Descárgalo aquí</a>.
       </video>
-      <figcaption>Más de hora y media de pintura, resumida en un minuto.</figcaption>
+      <figcaption>Más de hora y media de pintura, resumida en un minuto con un <button type="button" class="gl" data-def="Vídeo acelerado que resume muchas horas de trabajo en pocos segundos.">timelapse</button>.</figcaption>
     </figure>
     <div>
     <h3>Las tres fases</h3>
@@ -276,6 +276,7 @@
   </div>
 </footer>
 
+<p class="gdef" id="gdef" role="tooltip" hidden></p>
 <p class="toast" id="toast" role="status"></p>
 <script src="/assets/js/main.js" defer></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>

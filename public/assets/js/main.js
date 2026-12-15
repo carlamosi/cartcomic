@@ -48,9 +48,9 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
     b.setAttribute('aria-expanded', 'true'); b.setAttribute('aria-describedby', 'gdef');
     const t = document.createElement('b'); t.textContent = b.textContent;
     box.replaceChildren(t, ' ' + b.dataset.def); box.hidden = false;
-    const p = box.parentElement.getBoundingClientRect(), r = b.getBoundingClientRect();
-    box.style.left = Math.max(0, Math.min(r.left - p.left + r.width / 2 - box.offsetWidth / 2, p.width - box.offsetWidth)) + 'px';
-    box.style.top = r.bottom - p.top + 8 + 'px';
+    const r = b.getBoundingClientRect(), W = document.documentElement.clientWidth;
+    box.style.left = Math.max(8, Math.min(r.left + r.width / 2 - box.offsetWidth / 2, W - box.offsetWidth - 8)) + scrollX + 'px';
+    box.style.top = r.bottom + scrollY + 8 + 'px';
   };
   words.forEach(b => {
     b.setAttribute('aria-expanded', 'false');
@@ -63,6 +63,7 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
   document.addEventListener('pointerdown', e => { if (!words.includes(e.target)) hide(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
   addEventListener('resize', hide);
+  document.querySelector('.cast')?.addEventListener('scroll', hide);
 })();
 
 /* Visor del cómic */
@@ -240,7 +241,8 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
 /* Audio */
 (() => {
   const a = $('au'); if (!a) return;
-  const play = $('play'), seek = $('seek'), cur = $('cur'), dur = $('dur'), bars = [...document.querySelectorAll('#wave i')], spd = $('spd');
+  const play = $('play'), seek = $('seek'), cur = $('cur'), dur = $('dur'), wave = $('wave'), H = [...wave.querySelectorAll('i')].map(b => b.style.height), spd = $('spd');
+  let bars = [];
   const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
   let seeking = false, saved = 0;
   const paint = (t = a.currentTime) => {
@@ -250,6 +252,14 @@ const swap = (btn, icon) => btn.querySelector('use').setAttribute('href', '#i-' 
     cur.textContent = fmt(t);
     bars.forEach((b, x) => b.classList.toggle('on', x < k));
   };
+  /* tantas barras como quepan, para que la onda ocupe todo el recuadro */
+  new ResizeObserver(() => {
+    const k = Math.max(20, Math.floor(wave.clientWidth / 7));
+    if (k === bars.length) return;
+    wave.querySelectorAll('i').forEach(b => b.remove());
+    bars = Array.from({ length: k }, (_, x) => Object.assign(document.createElement('i'), { style: `height:${H[x % H.length]}` }));
+    wave.append(...bars); paint();
+  }).observe(wave);
   a.addEventListener('loadedmetadata', () => {
     dur.textContent = fmt(a.duration);
     const t = +store.get('audio');
